@@ -28,7 +28,8 @@ func main(){
 
     a=Dog{Name:"Buddy"}
     fmt.Println(a.Speak())
-
+    
     a=Cat{Name:"Buddi"}
     fmt.Println(a.Speak())
+
 }
